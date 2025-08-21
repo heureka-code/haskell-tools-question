@@ -1,0 +1,164 @@
+<!-- vim: set nomodeline: -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>health://</title>
+<meta name="colorscheme" content="default"></meta>
+<style>
+* {font-family: monospace}
+body {background-color: #14161b; color: #e0e2ea}
+.healthHeadingChar {}
+.healthSectionDelim {}
+.DiagnosticOk {color: #b3f6c0}
+.DiagnosticError {color: #ffc0b9}
+.PreProc {color: #e0e2ea}
+.Conceal {color: #4f5258}
+.DiagnosticWarn {color: #fce094}
+.String {color: #b3f6c0}
+.Special {color: #8cf8f7}
+.Comment {color: #9b9ea4}
+.Normal {color: #e0e2ea; background-color: #14161b}
+</style>
+</head>
+<body style="display: flex">
+<pre>
+
+<span class="healthHeadingChar"><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span></span>
+<span class="healthSectionDelim">haskell-tools:                                                            1 ⚠️</span>
+
+<span class="PreProc">Checking for Lua dependencies</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ⚠️ <span class="DiagnosticWarn">WARNING</span> telescope not installed. Required for hoogle search modes &quot;telescope-local&quot; and &quot;telescope-web&quot; [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
+
+<span class="PreProc">Checking external dependencies</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> haskell-language-server: found haskell-language-server version: 2.10.0.0 (GHC: 9.8.4) (PATH: /nix/store/iqmccsq4a3laz7zc570rmvh5mpvkiqh1-haskell-language-server-2.10.0.0/bin/haskell-language-server-wrapper)
+- ✅ <span class="DiagnosticOk">OK</span> hoogle: found Hoogle 5.0.18.4, <span class="String">https://hoogle.haskell.org/</span>
+- ✅ <span class="DiagnosticOk">OK</span> fast-tags: found fast-tags, version 2.0.3
+- ✅ <span class="DiagnosticOk">OK</span> curl: found curl 8.14.1 (x86_64-pc-linux-gnu) libcurl/8.14.1 OpenSSL/3.4.2 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.5 libssh2/1.11.1 nghttp2/1.65.0
+- ✅ <span class="DiagnosticOk">OK</span> haskell-debug-adapter: found haskell-debug-adapter-0.0.42.0
+- ✅ <span class="DiagnosticOk">OK</span> ghci-dap: found The Glorious Glasgow Haskell Compilation System, version 9.8.4
+
+<span class="PreProc">Checking config</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> No errors found in config.
+
+<span class="PreProc">Checking for conflicting plugins</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> No conflicting plugins detected.
+
+<span class="healthHeadingChar"><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span></span>
+<span class="healthSectionDelim">lazy:                                                               3 ⚠️  1 ❌</span>
+
+<span class="PreProc">lazy.nvim</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- <span class="Special">{lazy.nvim}</span> version <span class="Normal"><span class="Conceal"></span></span><span class="Comment">11.17.1</span><span class="Normal"><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> <span class="Special">{git}</span> <span class="Normal"><span class="Conceal"></span></span><span class="Comment">version 2.50.1</span><span class="Normal"><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> no existing packages found by other package managers
+- ✅ <span class="DiagnosticOk">OK</span> packer_compiled.lua not found
+
+<span class="PreProc">luarocks</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- checking <span class="Normal"><span class="Conceal"></span></span><span class="Comment">hererocks</span><span class="Normal"><span class="Conceal"></span></span> installation
+- ✅ <span class="DiagnosticOk">OK</span> no plugins require <span class="Normal"><span class="Conceal"></span></span><span class="Comment">luarocks</span><span class="Normal"><span class="Conceal"></span></span>, so you can ignore any warnings below
+- ⚠️ <span class="DiagnosticWarn">WARNING</span> <span class="Special">{python3}</span> or <span class="Special">{python}</span> not installed
+- ❌ <span class="DiagnosticError">ERROR</span> <span class="Special">{/home/heureka/.local/share/nvim/lazy-rocks/hererocks/bin/luarocks}</span> not installed
+- ⚠️ <span class="DiagnosticWarn">WARNING</span> <span class="Special">{/home/heureka/.local/share/nvim/lazy-rocks/hererocks/bin/lua}</span> version <span class="Normal"><span class="Conceal"></span></span><span class="Comment">5.1</span><span class="Normal"><span class="Conceal"></span></span> not installed
+- ⚠️ <span class="DiagnosticWarn">WARNING</span> Lazy won't be able to install plugins that require <span class="Normal"><span class="Conceal"></span></span><span class="Comment">luarocks</span><span class="Normal"><span class="Conceal"></span></span>.
+  Here's what you can do:
+   - fix your <span class="Normal"><span class="Conceal"></span></span><span class="Comment">luarocks</span><span class="Normal"><span class="Conceal"></span></span> installation
+   - disable <span class="Normal"><span class="Conceal"></span></span><span class="String">hererocks</span><span class="Normal"><span class="Conceal"></span></span> with <span class="Normal"><span class="Conceal"></span></span><span class="Comment">opts.rocks.hererocks = false</span><span class="Normal"><span class="Conceal"></span></span>
+   - disable <span class="Normal"><span class="Conceal"></span></span><span class="Comment">luarocks</span><span class="Normal"><span class="Conceal"></span></span> support completely with <span class="Normal"><span class="Conceal"></span></span><span class="Comment">opts.rocks.enabled = false</span><span class="Normal"><span class="Conceal"></span></span>
+
+<span class="healthHeadingChar"><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span></span>
+<span class="healthSectionDelim">vim.deprecated:                                                             ✅</span>
+
+- ✅ <span class="DiagnosticOk">OK</span> No deprecated functions detected
+
+<span class="healthHeadingChar"><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span></span>
+<span class="healthSectionDelim">vim.health:                                                                 ✅</span>
+
+<span class="PreProc">Configuration</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> no issues found
+
+<span class="PreProc">Runtime</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> $VIMRUNTIME: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/share/nvim/runtime
+
+<span class="PreProc">Performance</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> Build type: Release
+
+<span class="PreProc">Remote Plugins</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> Up to date
+
+<span class="PreProc">terminal</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- key_backspace (kbs) terminfo entry: <span class="Normal"><span class="Conceal"></span></span><span class="Comment">key_backspace=\177</span><span class="Normal"><span class="Conceal"></span></span>
+- key_dc (kdch1) terminfo entry: <span class="Normal"><span class="Conceal"></span></span><span class="Comment">key_dc=\E[3~</span><span class="Normal"><span class="Conceal"></span></span>
+- $COLORTERM=&quot;truecolor&quot;
+
+<span class="PreProc">External Tools</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> ripgrep 14.1.1 (/home/heureka/.nix-profile/bin/rg)
+
+<span class="healthHeadingChar"><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span></span>
+<span class="healthSectionDelim">vim.lsp:                                                                    ✅</span>
+
+- LSP log level : WARN
+- Log path: /home/heureka/.local/state/nvim/lsp.log
+- Log size: 556 KB
+
+<span class="PreProc">vim.lsp: Active Clients</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- No active clients
+
+<span class="PreProc">vim.lsp: Enabled Configurations</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+
+<span class="PreProc">vim.lsp: File Watcher</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- file watching &quot;(workspace/didChangeWatchedFiles)&quot; disabled on all clients
+
+<span class="PreProc">vim.lsp: Position Encodings</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- No active clients
+
+<span class="healthHeadingChar"><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span></span>
+<span class="healthSectionDelim">vim.provider:                                                               ✅</span>
+
+<span class="PreProc">Clipboard (optional)</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> Clipboard tool found: wl-copy
+
+<span class="PreProc">Node.js provider (optional)</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- Disabled (loaded_node_provider=0).
+
+<span class="PreProc">Perl provider (optional)</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- Disabled (loaded_perl_provider=0).
+
+<span class="PreProc">Python 3 provider (optional)</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- Using: g:python3_host_prog = &quot;/nix/store/xiz8v8c5zdm2w6xgwwvlaxmihsmkhq07-neovim-0.11.3/bin/nvim-python3&quot;
+- Executable: /nix/store/xiz8v8c5zdm2w6xgwwvlaxmihsmkhq07-neovim-0.11.3/bin/nvim-python3
+- Python version: 3.12.11
+- pynvim version: 0.5.2
+- ✅ <span class="DiagnosticOk">OK</span> Latest pynvim is installed.
+
+<span class="PreProc">Python virtualenv</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> no $VIRTUAL_ENV
+
+<span class="PreProc">Ruby provider (optional)</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- Ruby: ruby 3.3.8 (2025-04-09 revision b200bad6cd) <span class="Special">[x86_64-linux]</span>
+- Host: /nix/store/xiz8v8c5zdm2w6xgwwvlaxmihsmkhq07-neovim-0.11.3/bin/nvim-ruby
+- ✅ <span class="DiagnosticOk">OK</span> Latest &quot;neovim&quot; gem is installed: Source locally installed gems is ignoring #&lt;Bundler::StubSpecification name=rbs version=3.4.0 platform=ruby&gt; because it is missing extensions
+  Source locally installed gems is ignoring #&lt;Bundler::StubSpecification name=racc version=1.7.3 platform=ruby&gt; because it is missing extensions
+  Source locally installed gems is ignoring #&lt;Bundler::StubSpecification name=debug version=1.9.2 platform=ruby&gt; because it is missing extensions
+  0.10.0
+
+
+<span class="healthHeadingChar"><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span><span class="Conceal"> </span></span>
+<span class="healthSectionDelim">vim.treesitter:                                                             ✅</span>
+
+<span class="PreProc">Treesitter features</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- Treesitter ABI support: min 13, max 15
+- WASM parser support: false
+
+<span class="PreProc">Treesitter parsers</span><span class="Normal"><span class="Conceal"></span><span class="Conceal"></span></span>
+- ✅ <span class="DiagnosticOk">OK</span> Parser: c                    ABI: 14, path: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/lib/nvim/parser/c.so
+- ✅ <span class="DiagnosticOk">OK</span> Parser: lua                  ABI: 14, path: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/lib/nvim/parser/lua.so
+- ✅ <span class="DiagnosticOk">OK</span> Parser: markdown             ABI: 14, path: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/lib/nvim/parser/markdown.so
+- ✅ <span class="DiagnosticOk">OK</span> Parser: markdown_inline      ABI: 14, path: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/lib/nvim/parser/markdown_inline.so
+- ✅ <span class="DiagnosticOk">OK</span> Parser: query                ABI: 14, path: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/lib/nvim/parser/query.so
+- ✅ <span class="DiagnosticOk">OK</span> Parser: vim                  ABI: 14, path: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/lib/nvim/parser/vim.so
+- ✅ <span class="DiagnosticOk">OK</span> Parser: vimdoc               ABI: 14, path: /nix/store/y6d3fsrmwryrhh058rr2j86s0i57xh24-neovim-unwrapped-0.11.3/lib/nvim/parser/vimdoc.so
+
+
+</pre>
+</body>
+</html>
